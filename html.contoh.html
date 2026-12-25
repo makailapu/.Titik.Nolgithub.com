@@ -1,0 +1,250 @@
+html
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Titik Nol Coffee Kuwarasan | Kopi & Nongkrong Kebumen</title>
+    <style>
+      :root {
+        --bg: #faf7f2;
+        --surface: #ffffff;
+        --primary: #3e2723;
+        --accent: #c88a4b;
+        --text: #2b211e;
+        --muted: #6d5d56;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      header {
+        background:
+          linear-gradient(rgba(30, 18, 14, 0.72), rgba(30, 18, 14, 0.72)),
+          url("https://unsplash.com") center/cover;
+        color: #fff;
+        padding: 4.5rem 1.5rem;
+        text-align: center;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        background: var(--primary);
+        color: #fff;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+      nav a {
+        color: #f3e9dc;
+        text-decoration: none;
+        margin-left: 1.2rem;
+        font-size: 0.95rem;
+      }
+      .badge {
+        background: var(--accent);
+        color: #fff;
+        padding: 0.3rem 0.8rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+      }
+      h1 {
+        font-size: 2.3rem;
+        margin: 0.8rem 0;
+      }
+      .hero-sub {
+        max-width: 560px;
+        margin: 0 auto 1.8rem;
+        color: #ece0d1;
+      }
+      .btn {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        margin: 0.3rem;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #fff;
+      }
+      .btn-outline {
+        border: 1.5px solid #fff;
+        color: #fff;
+      }
+      section {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 3.5rem 1.5rem;
+      }
+      h2 {
+        font-size: 1.65rem;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+      }
+      .section-desc {
+        color: var(--muted);
+        margin-bottom: 2rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 1.2rem;
+      }
+      .card {
+        background: var(--surface);
+        border-radius: 12px;
+        padding: 1.4rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+        border: 1px solid #efe7dc;
+      }
+      .card h3 {
+        color: var(--primary);
+        margin-bottom: 0.4rem;
+        font-size: 1.1rem;
+      }
+      .price {
+        color: var(--accent);
+        font-weight: 700;
+        margin-top: 0.6rem;
+        display: block;
+      }
+      .info-box {
+        background: var(--primary);
+        color: #fff;
+        border-radius: 16px;
+        padding: 2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.5rem;
+      }
+      .info-box h3 {
+        color: var(--accent);
+        margin-bottom: 0.4rem;
+      }
+      footer {
+        text-align: center;
+        padding: 1.8rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+        border-top: 1px solid #e6ddd0;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <strong>TITIK NOL COFFEE</strong>
+      <div>
+        <a href="#menu">Menu</a>
+        <a href="#acara">Pesanan Acara</a>
+        <a href="#lokasi">Lokasi & Jam</a>
+      </div>
+    </nav>
+
+    <header>
+      <span class="badge">Cabang Kuwarasan • Kebumen</span>
+      <h1>Mulai Harimu dari Titik Nol</h1>
+      <p class="hero-sub">
+        Kopi susu kekinian, racikan klasik, dan minuman segar di Perempatan
+        Mangli, Kuwarasan. Siap menemani santai maupun acara spesialmu.
+      </p>
+      <a href="#menu" class="btn btn-primary">Lihat Daftar Menu</a>
+      <a href="https://instagram.com" target="_blank" class="btn btn-outline"
+        >Instagram Resmi</a
+      >
+    </header>
+
+    <section id="menu">
+      <h2>Menu Favorit</h2>
+      <p class="section-desc">
+        Pilihan kopi dan non-kopi yang diracik segar setiap hari.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Kopi Susu Titik Nol</h3>
+          <p>
+            Perpaduan espresso house blend, susu segar, dan gula aren pilihan.
+          </p>
+          <span class="price">Mulai Rp 12.000</span>
+        </div>
+        <div class="card">
+          <h3>Americano / Long Black</h3>
+          <p>
+            Ekstraksi kopi murni berkarakter bersih, tersedia panas maupun
+            dingin.
+          </p>
+          <span class="price">Mulai Rp 10.000</span>
+        </div>
+        <div class="card">
+          <h3>Cokelat & Matcha Latte</h3>
+          <p>Pilihan non-kopi creamy yang pas untuk sore hari di Kuwarasan.</p>
+          <span class="price">Mulai Rp 13.000</span>
+        </div>
+        <div class="card">
+          <h3>Paket Botolan 1 Liter</h3>
+          <p>
+            Praktis untuk stok di rumah, rapat kantor, atau kumpul keluarga.
+          </p>
+          <span class="price">Mulai Rp 55.000</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="acara">
+      <h2>Layanan Pesanan Acara</h2>
+      <p class="section-desc">
+        Terima pesanan dalam jumlah banyak untuk rapat, pengajian, arisan,
+        hingga hajatan di area Kuwarasan dan sekitarnya.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Pilih Varian & Jumlah</h3>
+          <p>Kombinasikan menu kopi dan non-kopi sesuai selera tamu.</p>
+        </div>
+        <div class="card">
+          <h3>2. Konfirmasi Jadwal</h3>
+          <p>Pesan minimal H-1 agar racikan disiapkan segar tepat waktu.</p>
+        </div>
+        <div class="card">
+          <h3>3. Ambil / Antar Lokal</h3>
+          <p>Bisa diambil langsung di outlet Perempatan Mangli atau dikirim.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lokasi">
+      <div class="info-box">
+        <div>
+          <h3>Lokasi Outlet</h3>
+          <p>
+            Perempatan Mangli, Kuwarasan, Kabupaten Kebumen (Utara Masjid
+            Addin).
+          </p>
+        </div>
+        <div>
+          <h3>Jam Operasional</h3>
+          <p>Setiap Hari: 10.00 – 19.00 WIB</p>
+        </div>
+        <div>
+          <h3>Kontak & Media Sosial</h3>
+          <p>Instagram: @titiknolcoffee.kuwarasan</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Titik Nol Coffee Kuwarasan • Referensi Desain Web
+    </footer>
+  </body>
+</html>
